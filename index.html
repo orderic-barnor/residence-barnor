@@ -6,374 +6,7 @@
 <title>Résidence Aitchedji · Calaví, Bénin</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-:root {
-  --ink:     #0C0B09;
-  --ink-60:  rgba(12,11,9,0.60);
-  --ink-30:  rgba(12,11,9,0.30);
-  --ink-12:  rgba(12,11,9,0.12);
-  --ink-06:  rgba(12,11,9,0.06);
-  --stone:   #F4F1EC;
-  --brass:   #9A7B3C;
-  --brass-lt:#EDE3CE;
-  --white:   #FFFFFF;
-}
-
-html { scroll-behavior: smooth; }
-
-body {
-  background: var(--stone);
-  color: var(--ink);
-  font-family: 'Inter', sans-serif;
-  font-size: 14px;
-  font-weight: 300;
-  line-height: 1.7;
-  -webkit-font-smoothing: antialiased;
-  min-height: 100vh;
-}
-
-/* ── LAYOUT ── */
-.wrap { max-width: 1040px; margin: 0 auto; padding: 0 48px; }
-
-/* ── NAV ── */
-nav {
-  padding: 28px 0;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  border-bottom: 0.5px solid var(--ink-12);
-}
-.nav-mark {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 18px;
-  font-weight: 400;
-  letter-spacing: .02em;
-  color: var(--ink);
-}
-.nav-location {
-  font-size: 11px;
-  font-weight: 400;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  color: var(--ink-60);
-}
-.nav-contact {
-  font-size: 12px;
-  font-weight: 400;
-  letter-spacing: .06em;
-  color: var(--ink);
-  text-decoration: none;
-  border-bottom: 0.5px solid var(--ink-30);
-  padding-bottom: 1px;
-  transition: color .2s, border-color .2s;
-}
-.nav-contact:hover { color: var(--brass); border-color: var(--brass); }
-
-/* ── HERO ── */
-.hero { padding: 96px 0 72px; }
-.hero-eyebrow {
-  font-size: 11px;
-  font-weight: 400;
-  letter-spacing: .2em;
-  text-transform: uppercase;
-  color: var(--brass);
-  margin-bottom: 28px;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-.hero-eyebrow::before {
-  content: '';
-  display: block;
-  width: 32px;
-  height: 0.5px;
-  background: var(--brass);
-}
-.hero-title {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 68px;
-  font-weight: 300;
-  line-height: 1.05;
-  letter-spacing: -.01em;
-  color: var(--ink);
-  margin-bottom: 32px;
-  max-width: 700px;
-}
-.hero-title em {
-  font-style: italic;
-  font-weight: 300;
-  color: var(--ink-60);
-}
-.hero-body {
-  font-size: 15px;
-  font-weight: 300;
-  color: var(--ink-60);
-  max-width: 480px;
-  line-height: 1.8;
-  margin-bottom: 56px;
-}
-
-/* ── NUMBERS BAR ── */
-.numbers {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  border-top: 0.5px solid var(--ink-12);
-  border-bottom: 0.5px solid var(--ink-12);
-  margin-bottom: 96px;
-  padding: 0;
-}
-.number-item {
-  padding: 36px 0;
-  border-right: 0.5px solid var(--ink-12);
-}
-.number-item:first-child { padding-left: 0; }
-.number-item:last-child { border-right: none; padding-right: 0; }
-.number-item + .number-item { padding-left: 40px; }
-.number-val {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 44px;
-  font-weight: 300;
-  line-height: 1;
-  color: var(--ink);
-  margin-bottom: 8px;
-  letter-spacing: -.01em;
-}
-.number-label {
-  font-size: 11px;
-  font-weight: 400;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  color: var(--ink-60);
-}
-
-/* ── SECTION TITLE ── */
-.section-head {
-  display: flex;
-  align-items: baseline;
-  gap: 20px;
-  margin-bottom: 40px;
-}
-.section-num {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 13px;
-  font-weight: 300;
-  color: var(--ink-30);
-}
-.section-title-text {
-  font-size: 11px;
-  font-weight: 400;
-  letter-spacing: .16em;
-  text-transform: uppercase;
-  color: var(--ink-60);
-}
-
-/* ── LISTINGS ── */
-.listings { margin-bottom: 96px; }
-.listing {
-  display: grid;
-  grid-template-columns: 80px 1fr auto;
-  align-items: start;
-  gap: 40px;
-  padding: 40px 0;
-  border-top: 0.5px solid var(--ink-12);
-  text-decoration: none;
-  color: inherit;
-  transition: background .2s;
-  cursor: pointer;
-  position: relative;
-}
-.listing::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: var(--white);
-  opacity: 0;
-  transition: opacity .25s;
-  pointer-events: none;
-  border-radius: 2px;
-  margin: 0 -24px;
-}
-.listing:hover::after { opacity: .5; }
-.listing:last-child { border-bottom: 0.5px solid var(--ink-12); }
-
-.listing-num {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 52px;
-  font-weight: 300;
-  line-height: 1;
-  color: var(--ink-12);
-  letter-spacing: -.02em;
-  padding-top: 4px;
-  position: relative;
-  z-index: 1;
-}
-.listing-body { position: relative; z-index: 1; }
-.listing-tag {
-  font-size: 10px;
-  font-weight: 500;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  color: var(--brass);
-  margin-bottom: 10px;
-}
-.listing-title {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 28px;
-  font-weight: 400;
-  line-height: 1.2;
-  color: var(--ink);
-  margin-bottom: 10px;
-}
-.listing-desc {
-  font-size: 13px;
-  font-weight: 300;
-  color: var(--ink-60);
-  line-height: 1.7;
-  max-width: 400px;
-  margin-bottom: 20px;
-}
-.listing-chips { display: flex; gap: 8px; flex-wrap: wrap; }
-.chip {
-  font-size: 11px;
-  font-weight: 400;
-  letter-spacing: .06em;
-  color: var(--ink-60);
-  border: 0.5px solid var(--ink-12);
-  padding: 4px 12px;
-  border-radius: 2px;
-  background: transparent;
-}
-
-.listing-right { text-align: right; position: relative; z-index: 1; padding-top: 4px; }
-.listing-price {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 32px;
-  font-weight: 300;
-  color: var(--ink);
-  line-height: 1;
-  margin-bottom: 4px;
-}
-.listing-price-sub {
-  font-size: 11px;
-  color: var(--ink-60);
-  letter-spacing: .06em;
-  margin-bottom: 20px;
-}
-.listing-return {
-  font-size: 12px;
-  font-weight: 400;
-  color: var(--ink-60);
-  margin-bottom: 3px;
-}
-.listing-return strong {
-  color: var(--ink);
-  font-weight: 500;
-}
-.listing-arrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 11px;
-  font-weight: 400;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  color: var(--ink);
-  margin-top: 16px;
-  border-bottom: 0.5px solid var(--ink-30);
-  padding-bottom: 2px;
-  transition: color .2s, border-color .2s;
-}
-.listing:hover .listing-arrow { color: var(--brass); border-color: var(--brass); }
-.listing-arrow svg { width: 12px; height: 12px; }
-
-/* ── MANIFESTO ── */
-.manifesto {
-  border-top: 0.5px solid var(--ink-12);
-  padding: 80px 0;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 80px;
-  margin-bottom: 0;
-}
-.manifesto-title {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 36px;
-  font-weight: 300;
-  line-height: 1.3;
-  color: var(--ink);
-}
-.manifesto-title em { font-style: italic; color: var(--ink-60); }
-.manifesto-body { font-size: 14px; font-weight: 300; color: var(--ink-60); line-height: 1.9; }
-.manifesto-body p + p { margin-top: 16px; }
-
-/* ── FOOTER ── */
-footer {
-  border-top: 0.5px solid var(--ink-12);
-  padding: 32px 0 48px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-}
-.footer-id {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 16px;
-  font-weight: 300;
-}
-.footer-sub {
-  font-size: 11px;
-  color: var(--ink-60);
-  letter-spacing: .06em;
-  margin-top: 3px;
-}
-.footer-wa {
-  font-size: 12px;
-  font-weight: 400;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: var(--ink);
-  text-decoration: none;
-  border-bottom: 0.5px solid var(--ink-30);
-  padding-bottom: 2px;
-  transition: color .2s, border-color .2s;
-}
-.footer-wa:hover { color: var(--brass); border-color: var(--brass); }
-
-/* ── RESPONSIVE ── */
-@media (max-width: 768px) {
-  .wrap { padding: 0 24px; }
-  nav { padding: 20px 0; }
-  .nav-location { display: none; }
-  .hero { padding: 56px 0 48px; }
-  .hero-title { font-size: 42px; margin-bottom: 20px; }
-  .hero-body { font-size: 14px; margin-bottom: 40px; }
-  .numbers { grid-template-columns: repeat(2, 1fr); margin-bottom: 56px; }
-  .number-item { padding: 24px 0; }
-  .number-item:nth-child(2) { border-right: none; }
-  .number-item:nth-child(3) { border-right: 0.5px solid var(--ink-12); padding-left: 0; border-top: 0.5px solid var(--ink-12); }
-  .number-item:nth-child(4) { border-right: none; padding-left: 24px; border-top: 0.5px solid var(--ink-12); }
-  .number-item + .number-item { padding-left: 0; }
-  .number-item:nth-child(2) { padding-left: 24px; }
-  .number-val { font-size: 32px; }
-  .listing { grid-template-columns: 48px 1fr; gap: 20px; }
-  .listing-right { display: none; }
-  .listing-num { font-size: 36px; }
-  .listing-title { font-size: 22px; }
-  .listing-chips { display: none; }
-  .manifesto { grid-template-columns: 1fr; gap: 32px; padding: 48px 0; }
-  .manifesto-title { font-size: 26px; }
-  footer { flex-direction: column; align-items: flex-start; gap: 24px; }
-  .listings { margin-bottom: 56px; }
-}
-
-@media (min-width: 769px) and (max-width: 1040px) {
-  .wrap { padding: 0 32px; }
-  .hero-title { font-size: 52px; }
-  .listing { grid-template-columns: 64px 1fr auto; gap: 28px; }
-}
-</style>
+<link rel="stylesheet" href="assets/css/accueil.css">
 </head>
 <body>
 
@@ -404,11 +37,11 @@ footer {
       <div class="number-label">Années d'usage</div>
     </div>
     <div class="number-item">
-      <div class="number-val">60M<span style="font-size:24px">+</span></div>
+      <div class="number-val">80M<span class="number-unit">+</span></div>
       <div class="number-label">Valeur du bien (FCFA)</div>
     </div>
     <div class="number-item">
-      <div class="number-val">10<span style="font-size:24px">%</span></div>
+      <div class="number-val">10<span class="number-unit">%</span></div>
       <div class="number-label">Commission gestion</div>
     </div>
   </div>
@@ -420,7 +53,7 @@ footer {
       <span class="section-title-text">Les opportunités</span>
     </div>
 
-    <a class="listing" href="project1/index.html">
+    <a class="listing" href="projets/rdc/index.html">
       <div class="listing-num">01</div>
       <div class="listing-body">
         <div class="listing-tag">Rez-de-chaussée · Gros œuvre achevé</div>
@@ -437,8 +70,8 @@ footer {
       <div class="listing-right">
         <div class="listing-price">25M</div>
         <div class="listing-price-sub">FCFA · paiement unique</div>
-        <div class="listing-return">Retour potentiel <strong>~87M</strong></div>
-        <div class="listing-return">Récupération en <strong>~3,4 ans</strong></div>
+        <div class="listing-return">Revenu net 12 ans <strong>~59M</strong></div>
+        <div class="listing-return">Récupération en <strong>~5,1 ans</strong></div>
         <div class="listing-arrow">
           Voir la fiche
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
@@ -446,7 +79,7 @@ footer {
       </div>
     </a>
 
-    <a class="listing" href="project2/index.html">
+    <a class="listing" href="projets/r1/index.html">
       <div class="listing-num">02</div>
       <div class="listing-body">
         <div class="listing-tag">Premier étage · Construction neuve</div>
@@ -463,8 +96,8 @@ footer {
       <div class="listing-right">
         <div class="listing-price">40M</div>
         <div class="listing-price-sub">FCFA · paiement unique</div>
-        <div class="listing-return">Retour potentiel <strong>~92M</strong></div>
-        <div class="listing-return">Récupération en <strong>~5,2 ans</strong></div>
+        <div class="listing-return">Revenu net 12 ans <strong>~79M</strong></div>
+        <div class="listing-return">Récupération en <strong>~6,1 ans</strong></div>
         <div class="listing-arrow">
           Voir la fiche
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
@@ -472,7 +105,7 @@ footer {
       </div>
     </a>
 
-    <a class="listing" href="project3/index.html">
+    <a class="listing" href="projets/studio-piscine/index.html">
       <div class="listing-num">03</div>
       <div class="listing-body">
         <div class="listing-tag">Studio · Piscine semi-couverte · Exclusif</div>
@@ -488,8 +121,8 @@ footer {
       <div class="listing-right">
         <div class="listing-price">35M</div>
         <div class="listing-price-sub">FCFA · paiement unique</div>
-        <div class="listing-return">Retour potentiel <strong>~60M</strong></div>
-        <div class="listing-return">Récupération en <strong>~7,2 ans</strong></div>
+        <div class="listing-return">Revenu net 12 ans <strong>~65M</strong></div>
+        <div class="listing-return">Récupération en <strong>~6,5 ans</strong></div>
         <div class="listing-arrow">
           Voir la fiche
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
@@ -503,7 +136,7 @@ footer {
   <div class="manifesto">
     <div class="manifesto-title">Votre résidence au Bénin,<br><em>sans en être propriétaire.</em></div>
     <div class="manifesto-body">
-      <p>Ce n'est pas un achat. Ce n'est pas une location. C'est un droit d'usage exclusif de 12 ans — formalisé par acte notarié — qui vous donne accès à un bien d'une valeur de 60M+ FCFA pour un ticket unique.</p>
+      <p>Ce n'est pas un achat. Ce n'est pas une location. C'est un droit d'usage exclusif de 12 ans — formalisé par acte notarié — qui vous donne accès à un bien d'une valeur de 80M+ FCFA (terrain et maison) pour un ticket unique.</p>
       <p>Vous utilisez la résidence lors de vos séjours au Bénin. Pendant votre absence, notre service de gestion la confie à des locataires. Vous percevez les revenus. La maison travaille pour vous.</p>
       <p>En cas de décès, vos héritiers désignés reprennent les droits jusqu'au terme du bail.</p>
     </div>

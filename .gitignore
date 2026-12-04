@@ -18,3 +18,8 @@ _site/
 Gemfile.lock
 
 dossier-banque.html
+# macOS
+.DS_Store
+
+# Photos originales haute définition (versions web dans assets/images/)
+_originaux/

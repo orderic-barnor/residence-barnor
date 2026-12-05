@@ -1,4 +1,4 @@
-# Résidence Aitchedji — Calaví, Bénin
+# Résidence BARNOR — Calaví, Bénin
 
 Site vitrine statique (HTML/CSS/JS, sans build) qui présente trois opportunités
 d'investissement en **droit d'usage exclusif de 12 ans** dans la résidence familiale

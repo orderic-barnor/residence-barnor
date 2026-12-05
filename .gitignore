@@ -23,3 +23,6 @@ dossier-banque.html
 
 # Photos originales haute définition (versions web dans assets/images/)
 _originaux/
+
+# Cache de l’outil de contrôle de design
+.impeccable/hook.cache.json

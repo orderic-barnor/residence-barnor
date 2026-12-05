@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T23:51:49.502302+00:00",
+  "title": "Design System: Résidence BARNOR",
+  "extensions": {
+    "colorMeta": {
+      "ocre": {
+        "role": "secondary",
+        "displayName": "Ocre de façade",
+        "canonical": "#D9A43A",
+        "tonalRamp": [
+          "#170700",
+          "#382100",
+          "#5D3F00",
+          "#845F04",
+          "#AE8022",
+          "#D9A43A",
+          "#F9C970",
+          "#FFE798"
+        ]
+      },
+      "ocre-fonce": {
+        "role": "secondary",
+        "displayName": "Ocre ombré",
+        "canonical": "#B7841F",
+        "tonalRamp": [
+          "#170600",
+          "#392000",
+          "#5E3E00",
+          "#865D00",
+          "#B17F1B",
+          "#D4A556",
+          "#F3CA87",
+          "#FFE9AE"
+        ]
+      },
+      "turquoise": {
+        "role": "primary",
+        "displayName": "Turquoise de persienne",
+        "canonical": "#2F7F86",
+        "tonalRamp": [
+          "#000F12",
+          "#002D31",
+          "#0E4E54",
+          "#277279",
+          "#52969C",
+          "#82B9BE",
+          "#AEDBDF",
+          "#D2F7FA"
+        ]
+      },
+      "turquoise-fonce": {
+        "role": "primary",
+        "displayName": "Turquoise profond",
+        "canonical": "#22616A",
+        "tonalRamp": [
+          "#000F14",
+          "#002D33",
+          "#134E56",
+          "#387078",
+          "#659299",
+          "#91B6BB",
+          "#BBD7DC",
+          "#DDF3F7"
+        ]
+      },
+      "rose": {
+        "role": "tertiary",
+        "displayName": "Rose fané",
+        "canonical": "#C9675A",
+        "tonalRamp": [
+          "#1E0000",
+          "#45140F",
+          "#6F2E26",
+          "#9B4A40",
+          "#CA685B",
+          "#EB9386",
+          "#FFBAAE",
+          "#FFDBD0"
+        ]
+      },
+      "rose-fonce": {
+        "role": "tertiary",
+        "displayName": "Rose profond",
+        "canonical": "#A3473B",
+        "tonalRamp": [
+          "#1F0000",
+          "#47110C",
+          "#722B22",
+          "#A1463A",
+          "#C16F63",
+          "#DF9A8F",
+          "#FAC1B8",
+          "#FFE3DB"
+        ]
+      },
+      "terre": {
+        "role": "tertiary",
+        "displayName": "Terre de barre",
+        "canonical": "#8A3B22",
+        "tonalRamp": [
+          "#210000",
+          "#481101",
+          "#722C15",
+          "#994E37",
+          "#B87662",
+          "#D69F8E",
+          "#F2C5B7",
+          "#FFE6DB"
+        ]
+      },
+      "brun-inscription": {
+        "role": "tertiary",
+        "displayName": "Brun d'inscription",
+        "canonical": "#64270F",
+        "tonalRamp": [
+          "#220000",
+          "#471200",
+          "#6D311B",
+          "#8D5642",
+          "#AD7C6A",
+          "#CDA394",
+          "#EBC8BC",
+          "#FFE8DE"
+        ]
+      },
+      "persienne-bleu": {
+        "role": "tertiary",
+        "displayName": "Bleu de persienne",
+        "canonical": "#2B6F8F",
+        "tonalRamp": [
+          "#000D1A",
+          "#002B3D",
+          "#134B64",
+          "#2A6E8E",
+          "#5B91AD",
+          "#8AB5CC",
+          "#B5D7EA",
+          "#D9F3FF"
+        ]
+      },
+      "persienne-vert": {
+        "role": "tertiary",
+        "displayName": "Vert de persienne",
+        "canonical": "#3C7A6E",
+        "tonalRamp": [
+          "#00100B",
+          "#062D27",
+          "#1E4F46",
+          "#377267",
+          "#60958A",
+          "#8DB8AF",
+          "#B7DAD1",
+          "#DAF6EF"
+        ]
+      },
+      "chaux": {
+        "role": "neutral",
+        "displayName": "Blanc de chaux",
+        "canonical": "#F1EFE8",
+        "tonalRamp": [
+          "#0C0B09",
+          "#272624",
+          "#464542",
+          "#676662",
+          "#8A8984",
+          "#AFAEA8",
+          "#D3D1CB",
+          "#F0EEE7"
+        ]
+      },
+      "chaux-ombre": {
+        "role": "neutral",
+        "displayName": "Chaux ombrée",
+        "canonical": "#E2DED2",
+        "tonalRamp": [
+          "#0C0B08",
+          "#282622",
+          "#47453F",
+          "#68665F",
+          "#8C8980",
+          "#B1AEA4",
+          "#D5D1C5",
+          "#F2EEE3"
+        ]
+      },
+      "blanc": {
+        "role": "neutral",
+        "displayName": "Blanc",
+        "canonical": "#FFFFFF"
+      },
+      "encre": {
+        "role": "neutral",
+        "displayName": "Encre",
+        "canonical": "#1E2422",
+        "tonalRamp": [
+          "#080C0B",
+          "#222826",
+          "#414645",
+          "#626766",
+          "#868A89",
+          "#ABAFAD",
+          "#CED2D1",
+          "#ECEFEE"
+        ]
+      },
+      "encre-70": {
+        "role": "neutral",
+        "displayName": "Encre 70",
+        "canonical": "#444C49",
+        "tonalRamp": [
+          "#080C0B",
+          "#222826",
+          "#3F4744",
+          "#616865",
+          "#848B88",
+          "#AAAFAD",
+          "#CED2D0",
+          "#ECEFEE"
+        ]
+      },
+      "trait": {
+        "role": "neutral",
+        "displayName": "Trait",
+        "canonical": "rgba(30, 36, 34, 0.16)"
+      },
+      "fond-ocre": {
+        "role": "neutral",
+        "displayName": "Fond d'accent ocre",
+        "canonical": "#F6E9CB"
+      },
+      "fond-turquoise": {
+        "role": "neutral",
+        "displayName": "Fond d'accent turquoise",
+        "canonical": "#DCEBEC"
+      },
+      "fond-rose": {
+        "role": "neutral",
+        "displayName": "Fond d'accent rose",
+        "canonical": "#F4DFDA"
+      },
+      "fond-avis": {
+        "role": "neutral",
+        "displayName": "Fond d'avis",
+        "canonical": "#FBF3DF"
+      },
+      "texte-avis": {
+        "role": "neutral",
+        "displayName": "Texte d'avis",
+        "canonical": "#5E4310"
+      }
+    },
+    "typographyMeta": {
+      "inscription": {
+        "displayName": "Inscription peinte",
+        "purpose": "Nom peint sur le mur de la façade, une fois par page, décoratif."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "Titre de la plaque centrale et de la porte."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Titres de section et titre de fiche."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Noms de logements, en-têtes du registre, message clé."
+      },
+      "chiffre": {
+        "displayName": "Chiffre peint",
+        "purpose": "Chiffres clés, lining et tabulaires."
+      },
+      "body-large": {
+        "displayName": "Chapeau",
+        "purpose": "Chapeau et intros en encre 70."
+      },
+      "body": {
+        "displayName": "Corps",
+        "purpose": "Texte courant, 16px minimum sur mobile."
+      },
+      "label-fort": {
+        "displayName": "Libellé fort",
+        "purpose": "Boutons, titres d'étapes, lignes chiffrées."
+      },
+      "note": {
+        "displayName": "Note",
+        "purpose": "Hypothèses, conditions, détails de baie."
+      }
+    },
+    "shadows": [
+      {
+        "name": "moulure-corniche",
+        "value": "0 6px 0 rgba(30, 36, 34, 0.08)",
+        "purpose": "Sous la corniche, avec border-bottom 6px #E2DED2."
+      },
+      {
+        "name": "double-moulure-plaque",
+        "value": "inset 0 0 0 8px #F1EFE8, inset 0 0 0 9px rgba(30, 36, 34, 0.16), 0 3px 0 #B7841F",
+        "purpose": "Plaque centrale posée sur l'ocre."
+      },
+      {
+        "name": "moulure-arc",
+        "value": "0 0 0 7px #F1EFE8, 0 0 0 8px rgba(30, 36, 34, 0.16), 0 10px 0 7px #E2DED2",
+        "purpose": "Encadrement et appui des baies (5/6/8px sur mobile)."
+      },
+      {
+        "name": "plaque-de-porte",
+        "value": "inset 0 0 0 2px rgba(255, 255, 255, 0.35), 0 2px 0 #22616A, 0 6px 14px rgba(30, 36, 34, 0.18)",
+        "purpose": "Bouton principal ; seul flou du système."
+      },
+      {
+        "name": "contour-plat",
+        "value": "0 0 0 1px rgba(30, 36, 34, 0.16)",
+        "purpose": "Cartes, registre, chiffres clés."
+      },
+      {
+        "name": "cadre-portrait",
+        "value": "0 0 0 6px #FFFFFF, 0 0 0 7px rgba(30, 36, 34, 0.16)",
+        "purpose": "Cadre en arc du portrait du gestionnaire."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ouverture-persiennes",
+        "value": "1.4s cubic-bezier(.16, 1, .3, 1) both; delay 0 / .15s / .3s",
+        "purpose": "Ouverture orchestrée unique au chargement, de 0 à 74°. Absente en mouvement réduit."
+      },
+      {
+        "name": "persienne-survol",
+        "value": "transform .9s cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "74° à 88° au survol et au focus."
+      },
+      {
+        "name": "etat-bouton",
+        "value": "background-color .2s ease, transform .2s ease",
+        "purpose": "Survol et appui des plaques."
+      },
+      {
+        "name": "barre-whatsapp",
+        "value": "transform .3s ease, visibility .3s",
+        "purpose": "Entrée de la barre fixe mobile, seulement sans mouvement réduit."
+      },
+      {
+        "name": "zoom-photo",
+        "value": "transform .4s ease, scale 1.03",
+        "purpose": "Survol des photos de galerie, appareils à survol seulement."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "fiche-xs",
+        "value": "520px"
+      },
+      {
+        "name": "accueil-mobile",
+        "value": "720px"
+      },
+      {
+        "name": "fiche-md",
+        "value": "768px"
+      },
+      {
+        "name": "accueil-tablette",
+        "value": "960px"
+      }
+    ],
+    "themes": {
+      "theme-rdc": {
+        "facade": "#D9A43A",
+        "accent": "#8A3B22",
+        "accentBg": "#F6E9CB",
+        "persienne": "#2F7F86"
+      },
+      "theme-r1": {
+        "facade": "#2F7F86",
+        "accent": "#22616A",
+        "accentBg": "#DCEBEC",
+        "persienne": "#2B6F8F"
+      },
+      "theme-studio": {
+        "facade": "#C9675A",
+        "accent": "#A3473B",
+        "accentBg": "#F4DFDA",
+        "persienne": "#3C7A6E"
+      }
+    },
+    "exceptions": [
+      {
+        "name": "ombres-dures-decalees",
+        "reason": "Moulures de chaux du monde façade afro-brésilienne, pas un tic néobrutaliste."
+      },
+      {
+        "name": "persiennes-au-ras-de-l-arc",
+        "reason": "Les lames sont rognées par l'arc lui-même (overflow hidden), sans cadre ajouté."
+      },
+      {
+        "name": "fond-chaux-F1EFE8",
+        "reason": "Blanc de chaux du monde ; exception de détecteur cream-palette dans .impeccable/config.json."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Plaque de porte",
+      "kind": "button",
+      "refersTo": "button-plaque",
+      "description": "Bouton principal : écrire au gestionnaire sur WhatsApp.",
+      "html": "<a class=\"ds-plaque\" href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z\"/></svg>Écrire sur WhatsApp</a>",
+      "css": ".ds-plaque{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 24px;font-family:\"Atkinson Hyperlegible Next\",system-ui,sans-serif;font-size:17px;font-weight:700;line-height:1.2;text-decoration:none;color:#fff;background:#2F7F86;border-radius:4px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35),0 2px 0 #22616A,0 6px 14px rgba(30,36,34,.18);transition:background-color .2s ease,transform .2s ease}.ds-plaque svg{width:20px;height:20px}.ds-plaque:hover{background:#22616A}.ds-plaque:active{transform:translateY(1px)}.ds-plaque:focus-visible{outline:3px solid #2F7F86;outline-offset:3px}"
+    },
+    {
+      "name": "Plaque de chaux",
+      "kind": "button",
+      "refersTo": "button-plaque-chaux",
+      "description": "Plaque claire posée sur le turquoise de la porte.",
+      "html": "<div class=\"ds-porte-fond\"><a class=\"ds-plaque-chaux\" href=\"#\">Écrire par email</a></div>",
+      "css": ".ds-porte-fond{background:#2F7F86;padding:24px}.ds-plaque-chaux{display:inline-flex;align-items:center;min-height:48px;padding:12px 24px;font-family:\"Atkinson Hyperlegible Next\",system-ui,sans-serif;font-size:17px;font-weight:700;text-decoration:none;color:#1E2422;background:#F1EFE8;border-radius:4px;box-shadow:inset 0 0 0 2px rgba(30,36,34,.12),0 2px 0 #E2DED2,0 6px 14px rgba(0,0,0,.18);transition:background-color .2s ease}.ds-plaque-chaux:hover{background:#fff}.ds-plaque-chaux:focus-visible{outline:3px solid #F1EFE8;outline-offset:3px}"
+    },
+    {
+      "name": "Bouton contour",
+      "kind": "button",
+      "refersTo": "button-contour",
+      "description": "Action secondaire (export PDF des fiches).",
+      "html": "<button class=\"ds-contour\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M12 10v6m0 0l-3-3m3 3l3-3M3 17v3a1 1 0 001 1h16a1 1 0 001-1v-3M16 6l-4-4-4 4\"/></svg>Télécharger PDF</button>",
+      "css": ".ds-contour{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;font-family:\"Atkinson Hyperlegible Next\",system-ui,sans-serif;font-size:16px;font-weight:700;color:#1E2422;background:transparent;border:2px solid #1E2422;border-radius:4px;cursor:pointer}.ds-contour svg{width:18px;height:18px}.ds-contour:hover{background:#1E2422;color:#F1EFE8}.ds-contour:focus-visible{outline:3px solid #2F7F86;outline-offset:3px}"
+    },
+    {
+      "name": "Onglets de scénario",
+      "kind": "chip",
+      "refersTo": "onglet-scenario",
+      "description": "Choix de l'hypothèse d'occupation ; l'actif prend l'accent du thème.",
+      "html": "<div class=\"ds-onglets\"><button class=\"ds-onglet\">Hypothèse basse · 50 %</button><button class=\"ds-onglet ds-actif\">Hypothèse réaliste · 60 %</button><button class=\"ds-onglet\">Hypothèse optimiste · 80 %</button></div>",
+      "css": ".ds-onglets{display:flex;flex-wrap:wrap;gap:8px;--accent:#22616A}.ds-onglet{min-height:44px;padding:8px 16px;font-family:\"Atkinson Hyperlegible Next\",system-ui,sans-serif;font-size:16px;color:#1E2422;background:#fff;border:0;border-radius:4px;box-shadow:inset 0 0 0 1px rgba(30,36,34,.16);cursor:pointer}.ds-onglet:hover{box-shadow:inset 0 0 0 2px var(--accent)}.ds-onglet.ds-actif{color:#fff;background:var(--accent);box-shadow:none;font-weight:700}.ds-onglet:focus-visible{outline:3px solid #2F7F86;outline-offset:3px}"
+    },
+    {
+      "name": "Corniche",
+      "kind": "nav",
+      "refersTo": null,
+      "description": "Bande de chaux moulurée en tête : nom peint, liens, WhatsApp.",
+      "html": "<header class=\"ds-corniche\"><a class=\"ds-nom\" href=\"#\">Résidence BARNOR</a><nav class=\"ds-nav\"><a href=\"#\">Comment ça marche</a><a href=\"#\">Les logements</a></nav><a class=\"ds-nav-wa\" href=\"#\">WhatsApp</a></header>",
+      "css": ".ds-corniche{display:flex;align-items:center;gap:32px;padding:14px 24px;background:#F1EFE8;border-bottom:6px solid #E2DED2;box-shadow:0 6px 0 rgba(30,36,34,.08);font-family:\"Atkinson Hyperlegible Next\",system-ui,sans-serif}.ds-nom{font-family:\"Young Serif\",Georgia,serif;font-size:22px;letter-spacing:.02em;color:#8A3B22;text-decoration:none;margin-right:auto}.ds-nav{display:flex;gap:28px}.ds-nav a{font-size:16px;color:#444C49;text-decoration:none;padding:10px 0}.ds-nav a:hover{color:#1E2422;text-decoration:underline}.ds-nav-wa{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;font-size:16px;font-weight:700;color:#fff;background:#2F7F86;border-radius:4px;text-decoration:none}.ds-nav-wa:hover{background:#22616A}.ds-corniche a:focus-visible{outline:3px solid #2F7F86;outline-offset:3px}"
+    },
+    {
+      "name": "Baie en arc",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Signature : arc mouluré, persiennes à lames qui s'ouvrent au survol sur le gain estimé.",
+      "html": "<a class=\"ds-baie\" href=\"#\"><span class=\"ds-arc\" aria-hidden=\"true\"><span class=\"ds-int\"><span class=\"ds-int-l\">Gain estimé après ticket*</span><span class=\"ds-int-v\">~34M</span></span><span class=\"ds-pers ds-g\"></span><span class=\"ds-pers ds-d\"></span></span><span class=\"ds-baie-nom\">RDC · 2 chambres</span><span class=\"ds-baie-det\">Ticket 25M FCFA</span></a>",
+      "css": ".ds-baie{display:flex;flex-direction:column;width:180px;padding:16px;background:#D9A43A;color:#1E2422;text-decoration:none;font-family:\"Atkinson Hyperlegible Next\",system-ui,sans-serif}.ds-arc{--couleur:#2F7F86;position:relative;display:block;aspect-ratio:3/5.4;border-radius:50% 50% 0 0/33% 33% 0 0;overflow:hidden;box-shadow:0 0 0 7px #F1EFE8,0 0 0 8px rgba(30,36,34,.16),0 10px 0 7px #E2DED2;margin:8px 8px 22px;perspective:600px}.ds-int{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:34% 8% 10%;text-align:center;color:#F1EFE8;background:radial-gradient(120% 80% at 50% 100%,#33403c 0%,#1E2422 70%)}.ds-int-l{font-size:14px;line-height:1.25;max-width:11ch}.ds-int-v{font-family:\"Young Serif\",Georgia,serif;font-size:24px;color:#D9A43A;font-variant-numeric:lining-nums tabular-nums}.ds-pers{position:absolute;top:0;bottom:0;width:50%;background:repeating-linear-gradient(180deg,var(--couleur) 0 9px,color-mix(in srgb,var(--couleur),#000 28%) 9px 11px,color-mix(in srgb,var(--couleur),#fff 10%) 11px 12px);box-shadow:inset 0 0 0 3px color-mix(in srgb,var(--couleur),#000 20%);transition:transform .9s cubic-bezier(.16,1,.3,1)}.ds-g{left:0;transform-origin:left center;transform:rotateY(-74deg)}.ds-d{right:0;transform-origin:right center;transform:rotateY(74deg)}.ds-baie:hover .ds-g,.ds-baie:focus-visible .ds-g{transform:rotateY(-88deg)}.ds-baie:hover .ds-d,.ds-baie:focus-visible .ds-d{transform:rotateY(88deg)}@media (prefers-reduced-motion:reduce),(hover:none){.ds-g{transform:rotateY(-84deg)}.ds-d{transform:rotateY(84deg)}}.ds-baie-nom{font-family:\"Young Serif\",Georgia,serif;font-size:19px;line-height:1.2}.ds-baie-det{font-size:15px;font-variant-numeric:tabular-nums}.ds-baie:hover .ds-baie-nom{text-decoration:underline}.ds-baie:focus-visible{outline:3px solid #2F7F86;outline-offset:3px}"
+    },
+    {
+      "name": "Plaque centrale",
+      "kind": "card",
+      "refersTo": "plaque-centrale",
+      "description": "Panneau de chaux à double moulure posé sur la façade ocre.",
+      "html": "<div class=\"ds-mur\"><div class=\"ds-plaque-c\"><h2 class=\"ds-titre\">Votre résidence au Bénin, sans en être propriétaire.</h2><p class=\"ds-chapeau\">Un ticket unique, 12 ans d'usage exclusif, signé devant notaire.</p></div></div>",
+      "css": ".ds-mur{background:#D9A43A;padding:32px}.ds-plaque-c{background:#F1EFE8;padding:36px;border-radius:4px;box-shadow:inset 0 0 0 8px #F1EFE8,inset 0 0 0 9px rgba(30,36,34,.16),0 3px 0 #B7841F}.ds-titre{font-family:\"Young Serif\",Georgia,serif;font-weight:400;font-size:40px;line-height:1.08;letter-spacing:-.01em;color:#1E2422;margin:0 0 20px}.ds-chapeau{font-family:\"Atkinson Hyperlegible Next\",system-ui,sans-serif;font-size:18px;line-height:1.6;color:#444C49;max-width:40ch;margin:0}"
+    },
+    {
+      "name": "Carte de logement",
+      "kind": "card",
+      "refersTo": "carte",
+      "description": "Carte blanche à contour plat, titre précédé d'une pastille en arc.",
+      "html": "<article class=\"ds-carte\"><h3 class=\"ds-carte-t\">Appartement R+1</h3><p class=\"ds-carte-p\">3 pièces, à construire.</p><p class=\"ds-carte-c\">Ticket 40M FCFA · gain estimé ~39M*</p></article>",
+      "css": ".ds-carte{--c:#2F7F86;display:flex;flex-direction:column;gap:12px;padding:24px;background:#fff;border-radius:4px;box-shadow:0 0 0 1px rgba(30,36,34,.16);font-family:\"Atkinson Hyperlegible Next\",system-ui,sans-serif;max-width:320px}.ds-carte-t{font-family:\"Young Serif\",Georgia,serif;font-weight:400;font-size:22px;line-height:1.2;margin:0}.ds-carte-t::before{content:\"\";display:inline-block;margin-right:10px;width:12px;height:15px;border-radius:6px 6px 1px 1px;background:var(--c)}.ds-carte-p{color:#444C49;margin:0;font-size:17px}.ds-carte-c{font-weight:700;color:#1E2422;font-variant-numeric:tabular-nums;margin:0;font-size:16px}"
+    },
+    {
+      "name": "Message clé (terre de barre)",
+      "kind": "card",
+      "refersTo": "bande-terre",
+      "description": "Encadré terre de barre pour l'idée à retenir.",
+      "html": "<div class=\"ds-cle\"><p class=\"ds-cle-t\">À retenir</p><p class=\"ds-cle-x\">Un <strong>droit d'usage</strong> de 12 ans, sans transfert de propriété.</p></div>",
+      "css": ".ds-cle{background:#8A3B22;color:#F1EFE8;border-radius:4px;padding:24px 28px}.ds-cle-t{font-family:\"Young Serif\",Georgia,serif;font-size:22px;margin:0 0 8px}.ds-cle-x{font-family:\"Atkinson Hyperlegible Next\",system-ui,sans-serif;font-size:17px;color:rgba(241,239,232,.88);margin:0}.ds-cle-x strong{color:#F1EFE8}"
+    }
+  ],
+  "narrative": {
+    "northStar": "La façade qu'on ouvre",
+    "overview": "**Creative North Star: \"La façade qu'on ouvre\"**\n\nLe site est la façade d'une maison afro-brésilienne de Porto-Novo ou de Ouidah : murs passés à la chaux colorée, moulures blanc de chaux, persiennes à lames, corniche en haut, soubassement en terre de barre en bas. Chaque logement est une baie en arc ; ses persiennes s'ouvrent et laissent voir ce qu'il rapporte. Le système ne décore pas un site immobilier avec des motifs : il construit la page avec les matériaux de la maison, et chaque élément d'interface y a un équivalent bâti (bouton = plaque de porte, en-tête = corniche, pied = soubassement, section de clôture = porte turquoise).\n\nL'ambiance est chaude, locale et franche, jamais « luxe éditorial » : pas de crème neutre avec serif fin et filets, pas de grille promoteur à cartes égales. Le lettrage du fronton est peint, robuste (Young Serif) ; le texte courant est hyperlisible (Atkinson Hyperlegible Next) parce qu'on lit sur téléphone, en plein soleil, sur données mobiles. La densité est confortable : de grandes sections aérées, des chiffres tabulaires, des encadrés à plat.\n\nTout est dessiné en code (CSS, SVG inline, dégradés). Les seules images matricielles sont les photos réelles du chantier (`assets/images/rdc/`) et le portrait du gestionnaire (`assets/images/gestionnaire/`, provisoire). Aucune image générée.",
+    "keyCharacteristics": [
+      "Couleurs de chaux pleines et assumées : ocre, turquoise, rose fané, terre de barre, sur fond blanc de chaux.",
+      "Arcs partout où une forme compte : baies, pastilles, numéros d'étapes, cadre du portrait.",
+      "Profondeur par moulures : ombres dures décalées sans flou, lues comme du relief de chaux.",
+      "Persiennes animées une seule fois, ouvertes d'emblée quand le mouvement est réduit ou l'écran tactile.",
+      "Chiffres en Young Serif tabulaire, toujours accompagnés de leurs hypothèses."
+    ],
+    "rules": [
+      {
+        "name": "The Accent Lisible Rule",
+        "body": "Une couleur de façade ne s'écrit jamais en texte sur la chaux. Le texte d'accent prend la version profonde : terre (#8A3B22) pour l'ocre, turquoise profond (#22616A), rose profond (#A3473B). L'ocre n'apparaît en texte que sur l'encre, à l'intérieur des baies.",
+        "section": "colors"
+      },
+      {
+        "name": "The Une Fiche, Une Chaux Rule",
+        "body": "Chaque logement garde sa couleur partout : RDC ocre, R+1 turquoise, studio rose. Pastille, bandeau de fiche, fond d'accent et texte d'accent en dérivent ; on n'en mélange jamais deux sur une même fiche.",
+        "section": "colors"
+      },
+      {
+        "name": "The Porte Turquoise Rule",
+        "body": "Le turquoise est la couleur de l'action et de la porte. Un appel à écrire au gestionnaire est turquoise (ou plaque de chaux sur fond turquoise) ; aucune autre couleur ne prend ce rôle.",
+        "section": "colors"
+      },
+      {
+        "name": "The Seize Pixels Rule",
+        "body": "Le corps de texte ne descend jamais sous 16px, y compris sur mobile. Les notes restent à 15px, les libellés auxiliaires à 14px au minimum.",
+        "section": "typography"
+      },
+      {
+        "name": "The Peint Ou Lisible Rule",
+        "body": "Young Serif uniquement en graisse 400 pour ce qui est peint (titres, noms, chiffres) ; jamais pour un paragraphe. Atkinson pour tout ce qui se lit en continu.",
+        "section": "typography"
+      },
+      {
+        "name": "The Chiffres Alignés Rule",
+        "body": "Tout montant ou durée est en chiffres lining et tabulaires, pour comparer d'un logement à l'autre sans que les colonnes bougent.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tout Reste Visible Rule",
+        "body": "Sur téléphone, prix, gain estimé et contact restent à l'écran : la barre WhatsApp fixe n'apparaît qu'une fois le bouton principal sorti de la vue (IntersectionObserver), et le corps réserve 76px en bas pour elle.",
+        "section": "layout"
+      },
+      {
+        "name": "The Moulure Rule",
+        "body": "Une ombre décalée est toujours dure, vers le bas, dans une teinte de chaux ombrée ou la version profonde de la couleur qu'elle porte. Jamais d'ombre noire diffuse sous une carte.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** construire chaque nouvel élément avec un matériau de la façade : chaux, moulure, arc, persienne, plaque, terre de barre.",
+      "**Do** écrire les accents en version profonde sur chaux : terre (#8A3B22), turquoise profond (#22616A), rose profond (#A3473B).",
+      "**Do** garder le corps à 16px minimum, le contraste AA partout et des cibles tactiles de 44px minimum (48px pour la plaque principale).",
+      "**Do** ouvrir les persiennes d'emblée sous `prefers-reduced-motion: reduce` et `hover: none` ; limiter l'animation à une ouverture au chargement.",
+      "**Do** dessiner les icônes en SVG inline, 16 à 20px, en `currentColor`.",
+      "**Do** accompagner chaque estimation de son astérisque et de la mention « non garanti », et nommer le contrat « droit d'usage », jamais « bail » ni « deal ».",
+      "**Do** garder les chiffres en lining et tabulaires."
+    ],
+    "donts": [
+      "**Don't** poser l'ocre (#D9A43A) en texte sur la chaux : il échoue le contraste.",
+      "**Don't** placer de surtitre (kicker, eyebrow) au-dessus d'un titre : le titre parle seul.",
+      "**Don't** utiliser d'émoji ni de caractère glyphe comme icône.",
+      "**Don't** glisser vers le gabarit « luxe éditorial » : crème neutre, serif fin, filets décoratifs, numéros fantômes.",
+      "**Don't** aligner les logements en cartes égales de promoteur comme seule présentation : ils sont d'abord des baies sur une façade.",
+      "**Don't** ajouter d'ombre diffuse sous les cartes ; la profondeur passe par la moulure dure.",
+      "**Don't** introduire d'image générée ou de rendu 3D : seules les photos réelles du chantier et du gestionnaire."
+    ]
+  }
+}

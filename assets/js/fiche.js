@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════════
-   Fiches projet · Résidence Aitchedji
+   Fiches projet · Résidence BARNOR
    Script commun : projection locative, galerie, export PDF.
    Les paramètres de chaque fiche sont lus sur <body> :
      data-night   tarif nuit (FCFA)
@@ -40,7 +40,7 @@ function setScen(rate) {
   setText('total', '~' + fmtMoney(net * CFG.years));
   setText('payback', '~' + fmtYears(payback) + ' ans');
   setText('hl-sub', remaining > 0
-    ? 'les ' + fmtYears(remaining) + ' années restantes = bénéfice net'
+    ? 'les ' + fmtYears(remaining) + ' années restantes = gain estimé, non garanti'
     : 'mise non récupérée sur ' + CFG.years + ' ans');
 }
 

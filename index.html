@@ -3,154 +3,290 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Résidence Aitchedji · Calaví, Bénin</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<title>Résidence BARNOR · Calaví, Bénin</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Résidence BARNOR">
+<meta property="og:title" content="Résidence BARNOR · Votre résidence au Bénin, sans en être propriétaire">
+<meta property="og:description" content="Trois logements à Aitchedji, Calaví : un droit d'usage exclusif de 12 ans signé devant notaire, contre un ticket unique. Gestion locative incluse.">
+<meta property="og:url" content="https://orderic-barnor.github.io/residence-barnor/">
+<meta property="og:image" content="https://orderic-barnor.github.io/residence-barnor/assets/images/apercu-partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La maison existante de la résidence, à Aitchedji (Calaví)">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Trois logements à Aitchedji, Calaví : un droit d'usage exclusif de 12 ans signé devant notaire, contre un ticket unique. Gestion locative incluse.">
+<link rel="preload" href="assets/fonts/young-serif-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/atkinson-hyperlegible-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/base.css">
 <link rel="stylesheet" href="assets/css/accueil.css">
 </head>
 <body>
 
-<div class="wrap">
-
-  <!-- NAV -->
-  <nav>
-    <div class="nav-mark">Résidence Aitchedji</div>
-    <div class="nav-location">Calaví · Bénin</div>
-    <a class="nav-contact" href="https://wa.me/22966325353">Prendre contact</a>
-  </nav>
-
-  <!-- HERO -->
-  <div class="hero">
-    <div class="hero-eyebrow">Droit d'usage · 12 ans</div>
-    <h1 class="hero-title">Trois opportunités<br>d'investissement <em>résidentiel</em><br>à Calaví</h1>
-    <p class="hero-body">Une résidence bien située, des appartements de standing, un service de gestion locative. Investissez une fois — profitez-en à titre personnel et générez des revenus en votre absence.</p>
-  </div>
-
-  <!-- NUMBERS -->
-  <div class="numbers">
-    <div class="number-item">
-      <div class="number-val">3</div>
-      <div class="number-label">Opportunités</div>
-    </div>
-    <div class="number-item">
-      <div class="number-val">12</div>
-      <div class="number-label">Années d'usage</div>
-    </div>
-    <div class="number-item">
-      <div class="number-val">80M<span class="number-unit">+</span></div>
-      <div class="number-label">Valeur du bien (FCFA)</div>
-    </div>
-    <div class="number-item">
-      <div class="number-val">10<span class="number-unit">%</span></div>
-      <div class="number-label">Commission gestion</div>
+<!-- ═══ FAÇADE ═══ -->
+<header class="facade chaux-grain">
+  <div class="corniche">
+    <div class="corniche-inner">
+      <a class="nom-peint" href="#top">Résidence BARNOR</a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#comment">Comment ça marche</a>
+        <a href="#logements">Les logements</a>
+        <a href="#gestionnaire">Le gestionnaire</a>
+      </nav>
+      <a class="nav-wa" href="https://wa.me/22966325353?text=Bonjour%20Orderic%2C%20je%20suis%20int%C3%A9ress%C3%A9%28e%29%20par%20la%20R%C3%A9sidence%20BARNOR.%20Pouvez-vous%20m%27en%20dire%20plus%20%3F">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+        <span>WhatsApp</span>
+      </a>
     </div>
   </div>
 
-  <!-- LISTINGS -->
-  <div class="listings">
-    <div class="section-head">
-      <span class="section-num">—</span>
-      <span class="section-title-text">Les opportunités</span>
+  <div class="facade-inner" id="top">
+    <div class="plaque-centrale">
+      <h1 class="titre">Votre résidence au Bénin, sans en être propriétaire.</h1>
+      <p class="chapeau">Un ticket unique vous donne 12 ans d'usage exclusif d'un logement meublé à Aitchedji, Calaví, signé devant notaire. Vous y séjournez quand vous venez ; le reste du temps, notre conciergerie le loue et vous reverse les revenus nets.</p>
+      <div class="actions">
+        <a class="plaque" href="https://wa.me/22966325353?text=Bonjour%20Orderic%2C%20je%20suis%20int%C3%A9ress%C3%A9%28e%29%20par%20la%20R%C3%A9sidence%20BARNOR.%20Pouvez-vous%20m%27en%20dire%20plus%20%3F">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+          Écrire sur WhatsApp
+        </a>
+        <a class="lien-doux" href="#comment">Comment ça marche</a>
+      </div>
     </div>
 
-    <a class="listing" href="projets/rdc/index.html">
-      <div class="listing-num">01</div>
-      <div class="listing-body">
-        <div class="listing-tag">Rez-de-chaussée · Gros œuvre achevé</div>
-        <div class="listing-title">Appartement 2 chambres</div>
-        <p class="listing-desc">Bien dont le gros œuvre est achevé. Livré meublé après finitions. Résidence secondaire ou location courte durée.</p>
-        <div class="listing-chips">
-          <span class="chip">2 chambres</span>
-          <span class="chip">Douche privative</span>
-          <span class="chip">Salon · Cuisine</span>
-          <span class="chip">Garage</span>
-          <span class="chip">Meublé</span>
-        </div>
-      </div>
-      <div class="listing-right">
-        <div class="listing-price">25M</div>
-        <div class="listing-price-sub">FCFA · paiement unique</div>
-        <div class="listing-return">Revenu net 12 ans <strong>~59M</strong></div>
-        <div class="listing-return">Récupération en <strong>~5,1 ans</strong></div>
-        <div class="listing-arrow">
-          Voir la fiche
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </div>
-      </div>
-    </a>
-
-    <a class="listing" href="projets/r1/index.html">
-      <div class="listing-num">02</div>
-      <div class="listing-body">
-        <div class="listing-tag">Premier étage · Construction neuve</div>
-        <div class="listing-title">Appartement 3 pièces moderne</div>
-        <p class="listing-desc">Neuf au premier étage, gros œuvre et finitions inclus dans le ticket. Parking privatif, vue dégagée.</p>
-        <div class="listing-chips">
-          <span class="chip">3 pièces</span>
-          <span class="chip">Salle de bain</span>
-          <span class="chip">Cuisine équipée</span>
-          <span class="chip">Parking privatif</span>
-          <span class="chip">Meublé</span>
-        </div>
-      </div>
-      <div class="listing-right">
-        <div class="listing-price">40M</div>
-        <div class="listing-price-sub">FCFA · paiement unique</div>
-        <div class="listing-return">Revenu net 12 ans <strong>~79M</strong></div>
-        <div class="listing-return">Récupération en <strong>~6,1 ans</strong></div>
-        <div class="listing-arrow">
-          Voir la fiche
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </div>
-      </div>
-    </a>
-
-    <a class="listing" href="projets/studio-piscine/index.html">
-      <div class="listing-num">03</div>
-      <div class="listing-body">
-        <div class="listing-tag">Studio · Piscine semi-couverte · Exclusif</div>
-        <div class="listing-title">Studio standing + Piscine</div>
-        <p class="listing-desc">Studio haut de gamme avec piscine privatisée semi-couverte. Double source de revenus : studio et location piscine à la journée.</p>
-        <div class="listing-chips">
-          <span class="chip">Studio standing</span>
-          <span class="chip">Piscine privée</span>
-          <span class="chip">Parking 2 véhicules</span>
-          <span class="chip">Meublé</span>
-        </div>
-      </div>
-      <div class="listing-right">
-        <div class="listing-price">35M</div>
-        <div class="listing-price-sub">FCFA · paiement unique</div>
-        <div class="listing-return">Revenu net 12 ans <strong>~65M</strong></div>
-        <div class="listing-return">Récupération en <strong>~6,5 ans</strong></div>
-        <div class="listing-arrow">
-          Voir la fiche
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </div>
-      </div>
-    </a>
-
-  </div>
-
-  <!-- MANIFESTO -->
-  <div class="manifesto">
-    <div class="manifesto-title">Votre résidence au Bénin,<br><em>sans en être propriétaire.</em></div>
-    <div class="manifesto-body">
-      <p>Ce n'est pas un achat. Ce n'est pas une location. C'est un droit d'usage exclusif de 12 ans — formalisé par acte notarié — qui vous donne accès à un bien d'une valeur de 80M+ FCFA (terrain et maison) pour un ticket unique.</p>
-      <p>Vous utilisez la résidence lors de vos séjours au Bénin. Pendant votre absence, notre service de gestion la confie à des locataires. Vous percevez les revenus. La maison travaille pour vous.</p>
-      <p>En cas de décès, vos héritiers désignés reprennent les droits jusqu'au terme du bail.</p>
+    <div class="mur">
+    <p class="inscription" aria-hidden="true"><span class="inscription-nom">Résidence BARNOR</span><span class="inscription-lieu">Aitchedji</span></p>
+    <ul class="baies" aria-label="Les trois logements">
+      <li class="baie baie--ocre">
+        <a class="baie-lien" href="projets/rdc/index.html">
+          <span class="arc" aria-hidden="true">
+            <span class="interieur"><span class="interieur-label">Gain estimé après ticket*</span><span class="interieur-val">~34M</span></span>
+            <span class="persienne persienne--g"></span><span class="persienne persienne--d"></span>
+          </span>
+          <span class="baie-nom">Rez-de-chaussée</span>
+          <span class="baie-detail">2 chambres · 25M FCFA</span>
+          <span class="baie-etat">Gros œuvre achevé</span>
+        </a>
+      </li>
+      <li class="baie baie--turquoise">
+        <a class="baie-lien" href="projets/r1/index.html">
+          <span class="arc" aria-hidden="true">
+            <span class="interieur"><span class="interieur-label">Gain estimé après ticket*</span><span class="interieur-val">~39M</span></span>
+            <span class="persienne persienne--g"></span><span class="persienne persienne--d"></span>
+          </span>
+          <span class="baie-nom">Premier étage</span>
+          <span class="baie-detail">3 pièces · 40M FCFA</span>
+          <span class="baie-etat">À construire</span>
+        </a>
+      </li>
+      <li class="baie baie--rose">
+        <a class="baie-lien" href="projets/studio-piscine/index.html">
+          <span class="arc" aria-hidden="true">
+            <span class="interieur"><span class="interieur-label">Gain estimé après ticket*</span><span class="interieur-val">~30M</span></span>
+            <span class="persienne persienne--g"></span><span class="persienne persienne--d"></span>
+          </span>
+          <span class="baie-nom">Studio + piscine</span>
+          <span class="baie-detail">Studio · 35M FCFA</span>
+          <span class="baie-etat">À construire</span>
+        </a>
+      </li>
+    </ul>
     </div>
   </div>
+  <div class="soubassement" aria-hidden="true"></div>
+</header>
 
-  <!-- FOOTER -->
-  <footer>
+<main>
+
+  <!-- ═══ COMMENT ÇA MARCHE ═══ -->
+  <section class="section" id="comment" aria-labelledby="comment-titre">
+    <div class="wrap">
+      <h2 class="section-titre" id="comment-titre">Comment ça marche</h2>
+      <p class="section-intro">Ce n'est ni un achat ni une location classique : c'est un droit d'usage.</p>
+      <ol class="etapes">
+        <li class="etape">
+          <span class="etape-num" aria-hidden="true">1</span>
+          <h3 class="etape-titre">Un ticket unique</h3>
+          <p>Vous choisissez l'un des trois logements et réglez son ticket en une fois. Pas de loyer, pas de mensualité.</p>
+        </li>
+        <li class="etape">
+          <span class="etape-num" aria-hidden="true">2</span>
+          <h3 class="etape-titre">Un droit signé devant notaire</h3>
+          <p>Le droit d'usage exclusif de 12 ans est formalisé par acte notarié. En cas de décès, il passe à vos héritiers désignés.</p>
+        </li>
+        <li class="etape">
+          <span class="etape-num" aria-hidden="true">3</span>
+          <h3 class="etape-titre">Chez vous, et rentable</h3>
+          <p>Vous y séjournez quand vous venez au Bénin. Le reste du temps, notre conciergerie le loue et vous reverse les revenus nets.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ═══ LA RÉSIDENCE AUJOURD'HUI ═══ -->
+  <section class="section section--photos" aria-labelledby="photos-titre">
+    <div class="wrap">
+      <h2 class="section-titre" id="photos-titre">La résidence aujourd'hui</h2>
+      <p class="section-intro">Le rez-de-chaussée, gros œuvre achevé. Les finitions et l'ameublement sont compris dans le ticket ; le premier étage et le studio restent à construire.</p>
+      <div class="photos">
+        <figure class="photo photo--large">
+          <img src="assets/images/rdc/photo-2.webp" alt="La maison vue depuis l'allée, avec ses arcades et la citerne sur le toit" width="1600" height="1053" loading="lazy">
+        </figure>
+        <figure class="photo">
+          <img src="assets/images/rdc/photo-3.webp" alt="Le porche à colonnes du rez-de-chaussée" width="1600" height="894" loading="lazy">
+        </figure>
+        <figure class="photo">
+          <img src="assets/images/rdc/photo-1.webp" alt="Le portail et le mur d'enceinte, côté rue" width="1600" height="1200" loading="lazy">
+        </figure>
+      </div>
+      <p class="photos-legende">À 230 m du goudron, dans un quartier calme, près des commerces, des écoles et des hôpitaux.</p>
+    </div>
+  </section>
+
+  <!-- ═══ LES LOGEMENTS ═══ -->
+  <section class="section" id="logements" aria-labelledby="logements-titre">
+    <div class="wrap">
+      <h2 class="section-titre" id="logements-titre">Les trois logements</h2>
+
+      <div class="registre-wrap">
+        <table class="registre">
+          <caption class="visually-hidden">Comparaison des trois logements</caption>
+          <thead>
+            <tr>
+              <td></td>
+              <th scope="col"><span class="pastille pastille--ocre" aria-hidden="true"></span>Rez-de-chaussée</th>
+              <th scope="col"><span class="pastille pastille--turquoise" aria-hidden="true"></span>Premier étage</th>
+              <th scope="col"><span class="pastille pastille--rose" aria-hidden="true"></span>Studio + piscine</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Logement</th><td>2 chambres, garage</td><td>3 pièces, parking</td><td>Studio, piscine semi-couverte</td></tr>
+            <tr><th scope="row">État</th><td>Gros œuvre achevé</td><td>À construire</td><td>À construire</td></tr>
+            <tr><th scope="row">Ticket</th><td>25M FCFA<span class="eur">≈ 38 100 €</span></td><td>40M FCFA<span class="eur">≈ 61 000 €</span></td><td>35M FCFA<span class="eur">≈ 53 400 €</span></td></tr>
+            <tr><th scope="row">Revenu net estimé, 12 ans*</th><td>~59M</td><td>~79M</td><td>~65M</td></tr>
+            <tr><th scope="row">Ticket couvert en*</th><td>~5,1 ans</td><td>~6,1 ans</td><td>~6,5 ans</td></tr>
+            <tr class="registre-cle"><th scope="row">Gain estimé après ticket*</th><td>~34M</td><td>~39M</td><td>~30M</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">* Estimations non garanties : 60 % d'occupation au tarif de chaque fiche, après 25 % de frais (10 % de gestion, 15 % de charges), hors nuits que vous occupez vous-même. Le droit d'usage prend fin au bout de 12 ans : il n'a pas de valeur de revente. Euros au taux fixe de 655,957 FCFA.</p>
+
+      <div class="logements">
+        <article class="logement logement--ocre">
+          <h3 class="logement-titre">Rez-de-chaussée · 2 chambres</h3>
+          <p>Gros œuvre achevé ; finitions et ameublement compris dans le ticket. Votre pied-à-terre lors de vos séjours, loué en courte durée le reste du temps.</p>
+          <p class="logement-chiffres">Ticket 25M FCFA · gain estimé ~34M* · ticket couvert en ~5,1 ans*</p>
+          <p class="logement-meta">Douche privative · salon et cuisine · garage · livraison fixée à la signature</p>
+          <div class="logement-actions">
+            <a class="plaque plaque--petite" href="https://wa.me/22966325353?text=Bonjour%20Orderic%2C%20le%20logement%20du%20rez-de-chauss%C3%A9e%20%282%20chambres%2C%2025M%20FCFA%29%20de%20la%20R%C3%A9sidence%20BARNOR%20m%27int%C3%A9resse.%20Pouvez-vous%20m%27en%20dire%20plus%20%3F">Demander ce logement</a>
+            <a class="lien-doux" href="projets/rdc/index.html">Voir la fiche et les photos</a>
+          </div>
+        </article>
+        <article class="logement logement--turquoise">
+          <h3 class="logement-titre">Premier étage · 3 pièces</h3>
+          <p>À construire au-dessus du rez-de-chaussée : le ticket couvre la construction, les finitions et l'ameublement. Vue dégagée.</p>
+          <p class="logement-chiffres">Ticket 40M FCFA · gain estimé ~39M* · ticket couvert en ~6,1 ans*</p>
+          <p class="logement-meta">Salle de bain · cuisine équipée · parking privatif · livraison fixée à la signature</p>
+          <div class="logement-actions">
+            <a class="plaque plaque--petite" href="https://wa.me/22966325353?text=Bonjour%20Orderic%2C%20le%20logement%20du%20premier%20%C3%A9tage%20%283%20pi%C3%A8ces%2C%2040M%20FCFA%29%20de%20la%20R%C3%A9sidence%20BARNOR%20m%27int%C3%A9resse.%20Pouvez-vous%20m%27en%20dire%20plus%20%3F">Demander ce logement</a>
+            <a class="lien-doux" href="projets/r1/index.html">Voir la fiche</a>
+          </div>
+        </article>
+        <article class="logement logement--rose">
+          <h3 class="logement-titre">Studio avec piscine semi-couverte</h3>
+          <p>Un studio meublé et sa piscine, louée à la journée quand vous n'êtes pas là : deux sources de revenus.</p>
+          <p class="logement-chiffres">Ticket 35M FCFA · gain estimé ~30M* · ticket couvert en ~6,5 ans*</p>
+          <p class="logement-meta">Cuisine intégrée · parking 2 véhicules · livraison fixée à la signature</p>
+          <div class="logement-actions">
+            <a class="plaque plaque--petite" href="https://wa.me/22966325353?text=Bonjour%20Orderic%2C%20le%20studio%20avec%20piscine%20%2835M%20FCFA%29%20de%20la%20R%C3%A9sidence%20BARNOR%20m%27int%C3%A9resse.%20Pouvez-vous%20m%27en%20dire%20plus%20%3F">Demander ce logement</a>
+            <a class="lien-doux" href="projets/studio-piscine/index.html">Voir la fiche</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CE QUE VOUS OBTENEZ / VOS ENGAGEMENTS ═══ -->
+  <section class="section section--terre" aria-labelledby="droit-titre">
+    <div class="wrap">
+      <h2 class="section-titre" id="droit-titre">Ce que vous obtenez, ce que vous engagez</h2>
+      <div class="colonnes">
+        <div>
+          <h3 class="colonne-titre">Vous obtenez</h3>
+          <ul class="liste">
+            <li>Un droit d'usage exclusif de 12 ans, signé devant notaire.</li>
+            <li>Un logement meublé, à vous lors de chacun de vos séjours.</li>
+            <li>Les revenus nets de la location pendant votre absence.</li>
+            <li>La transmission du droit à vos héritiers désignés, jusqu'au terme des 12 ans.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="colonne-titre">Vous vous engagez</h3>
+          <ul class="liste">
+            <li>L'entretien courant du logement est à votre charge.</li>
+            <li>25 % des revenus locatifs couvrent la gestion (10 %) et les charges (15 %).</li>
+            <li>Au bout de 12 ans, le droit prend fin et le logement revient à la famille propriétaire, sans valeur de revente.</li>
+            <li>Chaque offre reste sous réserve de validation notariale et de l'accord du propriétaire.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="valeur">La résidence entière, terrain et maison, est estimée à plus de 80M FCFA. Elle reste propriété de la famille : votre droit d'usage n'y donne aucune part.</p>
+    </div>
+  </section>
+
+  <!-- ═══ LE GESTIONNAIRE ═══ -->
+  <section class="section" id="gestionnaire" aria-labelledby="gestionnaire-titre">
+    <div class="wrap gestionnaire">
+      <img class="gestionnaire-photo" src="assets/images/gestionnaire/orderic-barnor.webp" alt="Portrait d'Orderic Barnor" width="480" height="640" loading="lazy">
+      <div>
+        <h2 class="section-titre" id="gestionnaire-titre">Qui gère la résidence</h2>
+        <p class="gestionnaire-texte">Je suis Orderic Barnor, membre de la famille propriétaire de la résidence. Je pilote le projet, les travaux et la conciergerie, et je reste votre interlocuteur unique pendant les 12 ans.</p>
+        <ul class="liste liste--confiance">
+          <li>Chaque droit d'usage est signé devant notaire.</li>
+          <li>Visite sur place à Calaví ou en appel vidéo, avant toute décision.</li>
+          <li>Réponse sous 24 h, sur WhatsApp ou par email.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ LA PORTE ═══ -->
+  <section class="porte chaux-grain" aria-labelledby="porte-titre">
+    <div class="wrap">
+      <h2 class="porte-titre" id="porte-titre">Parlons de votre projet</h2>
+      <p class="porte-texte">Dites-nous quel logement vous intéresse : nous répondons sous 24 h, vous envoyons les détails et organisons une visite sur place ou en vidéo.</p>
+      <div class="actions">
+        <a class="plaque plaque--chaux" href="https://wa.me/22966325353?text=Bonjour%20Orderic%2C%20je%20suis%20int%C3%A9ress%C3%A9%28e%29%20par%20la%20R%C3%A9sidence%20BARNOR.%20Pouvez-vous%20m%27en%20dire%20plus%20%3F">Écrire sur WhatsApp</a>
+        <a class="porte-mail" href="mailto:barnororderic@gmail.com">barnororderic@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pied">
+  <div class="wrap pied-inner">
     <div>
-      <div class="footer-id">Orderic Barnor</div>
-      <div class="footer-sub">Gestionnaire du projet · Aitchedji, Calaví, Bénin</div>
+      <p class="pied-nom">Résidence BARNOR</p>
+      <p>Projet familial · Aitchedji, Calaví, Bénin</p>
     </div>
-    <a class="footer-wa" href="https://wa.me/22966325353">Contacter sur WhatsApp →</a>
-  </footer>
+    <ul class="pied-contact">
+      <li><a href="tel:+22966325353">+229 66 32 53 53</a></li>
+      <li><a href="mailto:barnororderic@gmail.com">barnororderic@gmail.com</a></li>
+    </ul>
+  </div>
+</footer>
 
-</div>
+<a class="barre-wa plaque" href="https://wa.me/22966325353?text=Bonjour%20Orderic%2C%20je%20suis%20int%C3%A9ress%C3%A9%28e%29%20par%20la%20R%C3%A9sidence%20BARNOR.%20Pouvez-vous%20m%27en%20dire%20plus%20%3F">Écrire sur WhatsApp</a>
+
+<script>
+  // Barre WhatsApp mobile : n'apparaît qu'une fois le bouton principal sorti de l'écran
+  (function () {
+    var barre = document.querySelector('.barre-wa'), plaque = document.querySelector('.plaque-centrale .plaque');
+    if (!barre || !plaque || !('IntersectionObserver' in window)) return;
+    barre.classList.add('cache');
+    new IntersectionObserver(function (e) { barre.classList.toggle('cache', e[0].isIntersecting || e[0].boundingClientRect.top > 0); }).observe(plaque);
+  })();
+</script>
 </body>
 </html>

@@ -1,0 +1,18 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html",
+          "projets/*/index.html"
+        ],
+        "createdAt": "2026-12-04T23:42:32.388Z",
+        "reason": "user confirmed: direction « façade afro-brésilienne » chosen on the decision page; #F1EFE8 is its whitewash (chaux) token"
+      }
+    ]
+  }
+}
